@@ -1,6 +1,7 @@
 <body>
   <h1>LITTLE VINEYARD STUDIO</h1>
   <div id="logo">
+![](Desktop/Documents/Little Vineyard/Media/Images/LVS_Logo_4)
     <h2>About Brown Bears</h2>
     
   </div>
